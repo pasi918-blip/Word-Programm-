@@ -1275,6 +1275,7 @@ const nl: Dict = {
     fontUnavailable: "{name} kon niet worden geladen",
     fontRefused: "{name} kan niet in een PDF worden ingesloten (de licentie verbiedt het, of het is geen statisch TrueType- of OpenType-lettertype)",
     fontNoAccess: "{name} kan niet worden gebruikt: deze browser deelt de op het apparaat geïnstalleerde lettertypen niet",
+    signature: "Handtekening",
   },
   export: {
     mxl: "Gecomprimeerde MusicXML (MXL)",

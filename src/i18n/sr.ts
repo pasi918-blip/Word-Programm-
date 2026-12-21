@@ -1278,6 +1278,7 @@ const sr: Dict = {
     fontUnavailable: "{name} није могао да се учита",
     fontRefused: "{name} не може да се угради у PDF (лиценца то забрањује или то није статички TrueType или OpenType фонт)",
     fontNoAccess: "{name} не може да се користи: овај прегледач не дели фонтове инсталиране на уређају",
+    signature: "Потпис",
   },
   export: {
     mxl: "Компримовани MusicXML (MXL)",

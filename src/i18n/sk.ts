@@ -1275,6 +1275,7 @@ const sk: Dict = {
     fontUnavailable: "{name} sa nepodarilo načítať",
     fontRefused: "{name} sa nedá vložiť do PDF (zakazuje to jeho licencia, alebo nejde o statické písmo TrueType či OpenType)",
     fontNoAccess: "{name} sa nedá použiť: tento prehliadač nesprístupňuje písma nainštalované v zariadení",
+    signature: "Podpis",
   },
   export: {
     mxl: "Komprimovaný MusicXML (MXL)",

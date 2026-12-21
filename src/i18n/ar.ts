@@ -1273,6 +1273,7 @@ const ar: Dict = {
     fontUnavailable: "تعذر تحميل {name}",
     fontRefused: "لا يمكن تضمين {name} في ملف PDF (ترخيصه يمنع ذلك، أو أنه ليس خط TrueType أو OpenType ثابتًا)",
     fontNoAccess: "لا يمكن استخدام {name}: هذا المتصفح لا يتيح الخطوط المثبتة على الجهاز",
+    signature: "توقيع",
   },
   export: {
     mxl: "MusicXML مضغوط (MXL)",

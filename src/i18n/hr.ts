@@ -1275,6 +1275,7 @@ const hr: Dict = {
     fontUnavailable: "{name} nije moguće učitati",
     fontRefused: "{name} nije moguće ugraditi u PDF (licenca to zabranjuje ili nije statički font TrueType ili OpenType)",
     fontNoAccess: "{name} nije moguće koristiti: ovaj preglednik ne dijeli fontove instalirane na uređaju",
+    signature: "Potpis",
   },
   export: {
     mxl: "Komprimirani MusicXML (MXL)",

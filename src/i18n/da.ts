@@ -1275,6 +1275,7 @@ const da: Dict = {
     fontUnavailable: "{name} kunne ikke indlæses",
     fontRefused: "{name} kan ikke integreres i en PDF (licensen forbyder det, eller det er ikke en statisk TrueType- eller OpenType-skrifttype)",
     fontNoAccess: "{name} kan ikke bruges: denne browser deler ikke de skrifttyper, der er installeret på enheden",
+    signature: "Underskrift",
   },
   export: {
     mxl: "Komprimeret MusicXML (MXL)",

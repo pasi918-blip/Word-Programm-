@@ -1273,6 +1273,7 @@ const sv: Dict = {
     fontUnavailable: "{name} kunde inte läsas in",
     fontRefused: "{name} kan inte bäddas in i en PDF (licensen förbjuder det, eller så är det inte ett statiskt TrueType- eller OpenType-teckensnitt)",
     fontNoAccess: "{name} kan inte användas: den här webbläsaren delar inte teckensnitten som är installerade på enheten",
+    signature: "Underskrift",
   },
   export: {
     mxl: "Komprimerad MusicXML (MXL)",

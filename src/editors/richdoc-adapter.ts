@@ -5,6 +5,7 @@ import { ScrollPosition } from "./ui/position";
 import { ReadingFullscreen } from "./reading-fullscreen";
 import { richdocBinding } from "./richdoc-binding";
 import { getLocale, t } from "../i18n";
+import { RichdocSign } from "./richdoc-sign";
 import { richdocPrintable, takeOverPrinting } from "./richdoc-print";
 import { getSettings, saveSettings, userName } from "../settings";
 import { pictureFromFile, type PictureKind } from "../formats/picture-convert";
@@ -25,6 +26,7 @@ class RichdocInstance implements EditorInstance {
   private disposed = false;
   private fullscreen: ReadingFullscreen | null = null;
   private binding: CollabBinding | null = null;
+  private signing: RichdocSign | null = null;
   /** Resolves once the editor exists. A session may start before it does. */
   private ready: Promise<void> = Promise.resolve();
   private container: HTMLElement | null = null;
@@ -70,6 +72,7 @@ class RichdocInstance implements EditorInstance {
           this.editor = editor;
           this.fullscreen?.attach(editor);
           takeOverPrinting(editor, this.host);
+          this.signing = new RichdocSign(container, editor);
         }
       })
       .catch((e: unknown) => {
@@ -88,9 +91,9 @@ class RichdocInstance implements EditorInstance {
     return this.editor?.saveLosses().map((l) => l.message) ?? [];
   }
 
-  /** Android Back: close richdoc's own dialog or popover first. */
+  /** Android Back: close the signature pad, or richdoc's own dialog or popover, first. */
   back(): boolean {
-    return this.editor?.closeTopmost() ?? false;
+    return this.signing?.back() || (this.editor?.closeTopmost() ?? false);
   }
 
   /** An OpenDocument text converts between its zipped and flat forms; nothing else converts. */
@@ -144,6 +147,8 @@ class RichdocInstance implements EditorInstance {
     this.disposed = true;
     this.binding?.unbind();
     this.fullscreen?.dispose();
+    this.signing?.dispose();
+    this.signing = null;
     this.editor?.destroy();
     this.editor = null;
   }
