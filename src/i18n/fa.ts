@@ -1258,6 +1258,7 @@ const fa: Dict = {
     fontUnavailable: "{name} بارگذاری نشد",
     fontRefused: "{name} را نمی‌توان در PDF جاسازی کرد (مجوزش اجازه نمی‌دهد، یا قلم ایستای TrueType یا OpenType نیست)",
     fontNoAccess: "{name} قابل استفاده نیست: این مرورگر قلم‌های نصب‌شده روی دستگاه را در اختیار نمی‌گذارد",
+    signature: "امضا",
   },
   export: {
     mxl: "MusicXML فشرده (MXL)",

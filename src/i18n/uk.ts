@@ -1298,6 +1298,7 @@ const uk: Dict = {
     fontUnavailable: "Не вдалося завантажити {name}",
     fontRefused: "{name} не можна вбудувати в PDF (ліцензія це забороняє, або це не статичний шрифт TrueType чи OpenType)",
     fontNoAccess: "{name} не можна використати: цей браузер не надає доступу до шрифтів, установлених на пристрої",
+    signature: "Підпис",
   },
   export: {
     mxl: "Стиснений MusicXML (MXL)",

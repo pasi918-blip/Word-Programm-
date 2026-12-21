@@ -1295,6 +1295,7 @@ const pl: Dict = {
     fontUnavailable: "Nie udało się wczytać {name}",
     fontRefused: "Nie można osadzić {name} w pliku PDF (licencja tego zabrania lub nie jest to statyczna czcionka TrueType ani OpenType)",
     fontNoAccess: "Nie można użyć {name}: ta przeglądarka nie udostępnia czcionek zainstalowanych na urządzeniu",
+    signature: "Podpis",
   },
   export: {
     mxl: "Skompresowany MusicXML (MXL)",

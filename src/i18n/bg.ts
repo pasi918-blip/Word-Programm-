@@ -1275,6 +1275,7 @@ const bg: Dict = {
     fontUnavailable: "{name} не можа да се зареди",
     fontRefused: "{name} не може да се вгради в PDF (лицензът му го забранява или не е статичен шрифт TrueType или OpenType)",
     fontNoAccess: "{name} не може да се използва: този браузър не споделя шрифтовете, инсталирани на устройството",
+    signature: "Подпис",
   },
   export: {
     mxl: "Компресиран MusicXML (MXL)",

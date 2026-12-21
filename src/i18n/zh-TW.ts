@@ -1258,6 +1258,7 @@ const zhTW: Dict = {
     fontUnavailable: "無法載入 {name}",
     fontRefused: "{name} 無法內嵌於 PDF（其授權禁止內嵌，或它不是靜態的 TrueType 或 OpenType 字型）",
     fontNoAccess: "無法使用 {name}：此瀏覽器不會分享裝置上安裝的字型",
+    signature: "簽名",
   },
   export: {
     mxl: "壓縮的 MusicXML（MXL）",

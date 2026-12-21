@@ -1273,6 +1273,7 @@ const he: Dict = {
     fontUnavailable: "לא ניתן היה לטעון את {name}",
     fontRefused: "לא ניתן להטביע את {name} בקובץ PDF (הרישיון שלו אוסר זאת, או שאינו גופן TrueType או OpenType סטטי)",
     fontNoAccess: "לא ניתן להשתמש ב-{name}: הדפדפן הזה אינו משתף את הגופנים המותקנים במכשיר",
+    signature: "חתימה",
   },
   export: {
     mxl: "MusicXML דחוס (MXL)",
